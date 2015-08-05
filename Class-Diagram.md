@@ -1,0 +1,1 @@
+![Spring Blog class diagram](http://file.millky.com/public/files/origoni/post_201507/2015-07-31-06-20-13_2000.png)
